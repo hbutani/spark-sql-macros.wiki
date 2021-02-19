@@ -1,6 +1,4 @@
 
-[[_TOC_]]
-
 ## Registering and using a macro
 
 - Register a macro by calling the `registerMacro function`. Its second argument
